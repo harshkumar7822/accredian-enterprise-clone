@@ -93,6 +93,8 @@ npm run dev
 Open browser:
 
 http://localhost:3000
+
+
 💡 Approach Taken
 Studied the Accredian Enterprise website layout and divided it into multiple sections.
 Created reusable React components for better code organization.
@@ -101,6 +103,8 @@ Used Tailwind CSS for responsive and modern styling.
 Implemented smooth navigation between sections.
 Integrated DummyJSON API to display dynamic expert information.
 Tested the website on different screen sizes and fixed UI issues.
+
+
 🤖 AI Usage Explanation
 
 AI tools were used during development to improve productivity and problem-solving.
@@ -117,6 +121,8 @@ Modified UI designs and styling manually.
 Integrated API functionality manually.
 Tested responsiveness and fixed layout issues.
 Improved component structure and readability.
+
+
 🔮 Improvements With More Time
 Add user authentication.
 Connect contact form with backend API.
@@ -125,6 +131,8 @@ Add admin dashboard.
 Add course enrollment functionality.
 Add more animations and interactions.
 Build a complete learning management system.
+
+
 👨‍💻 Author
 
 Harsh Kumar
